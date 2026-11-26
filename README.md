@@ -52,4 +52,4 @@ Por el momento, este proyecto está desarrollado exclusivamente por su creador. 
 ---
 
 ## 📌 **Demo**
-Puedes probar la aplicación en el siguiente enlace: [Registro de Ventas - Demo](https://gastongomezcuello.github.io/Entregable1-GomezCuello/)
+Puedes probar la aplicación en el siguiente enlace: [Registro de Ventas - Demo](https://gastongomezcuello.github.io/sales-record-with-reports/)
